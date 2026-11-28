@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("domaci3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e494d6d6e498bf952c9ff5d98f2c35c0c5dba5db")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1e6c7607b85eb4f07d41a54d629da8eb7f6f3740")]
 [assembly: System.Reflection.AssemblyProductAttribute("domaci3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("domaci3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

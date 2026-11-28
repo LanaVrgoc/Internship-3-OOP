@@ -5,6 +5,8 @@
         static List<Guest> guests = new List<Guest>();
         static List<Room> rooms = new List<Room>();
         static List<Reservation> reservations = new List<Reservation>();
+        static List<Employee> employees = new List<Employee>();
+        static List<Shift> shifts = new List<Shift>();
 
         static void Main()
         {
@@ -24,8 +26,10 @@
                         ReservationMenu();
                         break;
                     case "3":
+                        RoomMenu();
+                        break;
                     case "4":
-                        Console.WriteLine("nije jos aa");
+                        StaffMenu();
                         break;
                     case "5":
                         return;
@@ -60,6 +64,18 @@
             reservations.Add(new Reservation(ana, rooms[1], today.AddDays(1), today.AddDays(3)));
             reservations.Add(new Reservation(mate, rooms[4], today.AddDays(7), today.AddDays(12)));
             reservations.Add(new Reservation(antun, rooms[3], today.AddDays(14), today.AddDays(15)));
+
+            employees.Add(new Employee("Marko", "Marić", 1990, "Muški", "Recepcionar"));
+            employees.Add(new Employee("Iva", "Ivić", 1995, "Ženski", "Sobarica/Sobar"));
+            employees.Add(new Employee("Petra", "Perić", 1988, "Ženski", "Sobarica/Sobar"));
+            employees.Add(new Employee("Luka", "Lukić", 1985, "Muški", "Kuhar"));
+
+            shifts.Add(new Shift("Jutarnja", today.AddDays(1), new List<Employee>(employees)));
+
+            employees.Add(new Employee("Sara", "Sarić", 1993, "Ženski", "Recepcionar"));
+            employees.Add(new Employee("Nina", "Ninić", 1999, "Ženski", "Sobarica/Sobar"));
+            employees.Add(new Employee("Josip", "Jurić", 1991, "Muški", "Sobarica/Sobar"));
+            employees.Add(new Employee("Tomo", "Tomić", 1980, "Muški", "Kuhar"));
         }
 
         static string ReadText(string message)
@@ -556,6 +572,354 @@
                 Console.WriteLine("Brisanje prekinuto.");
             }
         }
+
+        static void RoomMenu()
+        {
+            while (true)
+            {
+                Console.WriteLine("\n1 - Prikaz svih soba\n2 - Dodavanje nove sobe\n3 - Pretraživanje soba\n4 - Brisanje sobe\n5 - Povratak na prethodni izbornik");
+                string choice = ReadText("Odabir");
+
+                switch (choice)
+                {
+                    case "1":
+                        PrintAllRooms();
+                        break;
+                    case "2":
+                        AddRoom();
+                        break;
+                    case "3":
+                        SearchRooms();
+                        break;
+                    case "4":
+                        DeleteRoom();
+                        break;
+                    case "5":
+                        return;
+                    default:
+                        Console.WriteLine("Krivi unos");
+                        break;
+                }
+            }
+        }
+
+        static void PrintAllRooms()
+        {
+            if (rooms.Count == 0)
+                Console.WriteLine("Nema soba.");
+
+            foreach (var room in rooms)
+            {
+                room.Print(reservations);
+            }
+        }
+
+        static int FindRoomByNumber(int number)
+        {
+            for (int i = 0; i < rooms.Count; i++)
+            {
+                if (rooms[i].Number == number)
+                    return i;
+            }
+            return -1;
+        }
+
+        static int FindRoomById(int id)
+        {
+            for (int i = 0; i < rooms.Count; i++)
+            {
+                if (rooms[i].Id == id)
+                    return i;
+            }
+            return -1;
+        }
+
+        static string ChooseCategory()
+        {
+            while (true)
+            {
+                Console.WriteLine("1 - Standard\n2 - Deluxe\n3 - Suite");
+                string choice = ReadText("Kategorija");
+
+                switch (choice)
+                {
+                    case "1":
+                        return "Standard";
+                    case "2":
+                        return "Deluxe";
+                    case "3":
+                        return "Suite";
+                    default:
+                        Console.WriteLine("Krivi unos");
+                        break;
+                }
+            }
+        }
+
+        static double ReadPrice()
+        {
+            double price;
+            while (!double.TryParse(ReadText("Cijena noćenja"), out price) || price <= 0)
+            {
+                Console.WriteLine("Kriva cijena.");
+            }
+            return price;
+        }
+
+        static void AddRoom()
+        {
+            int number = ReadNumber("Broj sobe");
+            while (number <= 0 || FindRoomByNumber(number) != -1)
+                number = ReadNumber("Broj je neispravan ili zauzet, broj sobe");
+
+            int floor = ReadNumber("Kat");
+            while (floor < 0)
+                floor = ReadNumber("Krivi kat, kat");
+
+            string category = ChooseCategory();
+
+            int capacity = ReadNumber("Kapacitet");
+            while (capacity < 1)
+                capacity = ReadNumber("Krivi kapacitet, kapacitet");
+
+            double price = ReadPrice();
+
+            if (Confirm($"Dodati sobu {number}?"))
+            {
+                rooms.Add(new Room(number, floor, category, capacity, price));
+                Console.WriteLine("Soba dodana.");
+            }
+            else
+            {
+                Console.WriteLine("Dodavanje prekinuto.");
+            }
+        }
+
+        static void DeleteRoom()
+        {
+            PrintAllRooms();
+
+            Console.WriteLine("1 - Po id-u\n2 - Po broju sobe");
+            string choice = ReadText("Odabir");
+            int index;
+
+            switch (choice)
+            {
+                case "1":
+                    index = FindRoomById(ReadNumber("Id sobe"));
+                    break;
+                case "2":
+                    index = FindRoomByNumber(ReadNumber("Broj sobe"));
+                    break;
+                default:
+                    Console.WriteLine("Krivi unos");
+                    return;
+            }
+
+            if (index == -1)
+            {
+                Console.WriteLine("Nema takve sobe.");
+                return;
+            }
+
+            Room room = rooms[index];
+
+            foreach (var reservation in reservations)
+            {
+                if (reservation.Room == room && reservation.Status == "Potvrđena")
+                {
+                    Console.WriteLine("Soba ima aktivnu rezervaciju i ne može se obrisati.");
+                    return;
+                }
+            }
+
+            if (Confirm($"Obrisati sobu {room.Number}?"))
+            {
+                rooms.RemoveAt(index);
+                Console.WriteLine("Soba obrisana.");
+            }
+            else
+            {
+                Console.WriteLine("Brisanje prekinuto.");
+            }
+        }
+
+        static void StaffMenu()
+        {
+            while (true)
+            {
+                Console.WriteLine("\n1 - Prikaz svih smjena\n2 - Kreiranje nove smjene\n3 - Dodavanje zaposlenika\n4 - Povratak na prethodni izbornik");
+                string choice = ReadText("Odabir");
+
+                switch (choice)
+                {
+                    case "1":
+                        PrintShifts();
+                        break;
+                    case "2":
+                        CreateShift();
+                        break;
+                    case "3":
+                        AddEmployee();
+                        break;
+                    case "4":
+                        return;
+                    default:
+                        Console.WriteLine("Krivi unos");
+                        break;
+                }
+            }
+        }
+
+        static void PrintShifts()
+        {
+            if (shifts.Count == 0)
+                Console.WriteLine("Nema smjena.");
+
+            foreach (var shift in shifts)
+            {
+                shift.Print();
+            }
+        }
+        static List<Employee> FreeEmployees(string position)
+        {
+            List<Employee> free = new List<Employee>();
+
+            foreach (var employee in employees)
+            {
+                bool taken = false;
+                foreach (var shift in shifts)
+                {
+                    if (shift.Members.Contains(employee))
+                        taken = true;
+                }
+
+                if (employee.Position == position && !taken)
+                    free.Add(employee);
+            }
+
+            return free;
+        }
+        static bool ChooseEmployee(string position, List<Employee> members)
+        {
+            List<Employee> free = FreeEmployees(position);
+
+            Console.WriteLine($"\nDostupni ({position}):");
+            foreach (var employee in free)
+            {
+                if (!members.Contains(employee))
+                    Console.WriteLine($"[{employee.Id}] {employee.FirstName} {employee.LastName} ({employee.BirthYear})");
+            }
+
+            while (true)
+            {
+                int id = ReadNumber("Id zaposlenika ili 0 za povratak");
+                if (id == 0)
+                    return false;
+
+                foreach (var employee in free)
+                {
+                    if (employee.Id == id && !members.Contains(employee))
+                    {
+                        members.Add(employee);
+                        return true;
+                    }
+                }
+
+                Console.WriteLine("Zaposlenik nije na listi.");
+            }
+        }
+
+        static void CreateShift()
+        {
+            if (FreeEmployees("Recepcionar").Count < 1 || FreeEmployees("Sobarica/Sobar").Count < 2 || FreeEmployees("Kuhar").Count < 1)
+            {
+                Console.WriteLine("Nema dovoljno slobodnih zaposlenika.");
+                return;
+            }
+
+            string name = ReadText("Naziv smjene");
+            while (name == "")
+                name = ReadText("Naziv smjene");
+
+            DateTime date = ReadDate("Datum smjene");
+            if (date < DateTime.Today)
+            {
+                Console.WriteLine("Datum ne može biti u prošlosti.");
+                return;
+            }
+
+            List<Employee> members = new List<Employee>();
+
+            if (!ChooseEmployee("Recepcionar", members))
+                return;
+            if (!ChooseEmployee("Sobarica/Sobar", members))
+                return;
+            if (!ChooseEmployee("Sobarica/Sobar", members))
+                return;
+            if (!ChooseEmployee("Kuhar", members))
+                return;
+
+            if (Confirm($"Kreirati smjenu {name}?"))
+            {
+                shifts.Add(new Shift(name, date, members));
+                Console.WriteLine("Smjena kreirana.");
+            }
+            else
+            {
+                Console.WriteLine("Kreiranje prekinuto.");
+            }
+        }
+
+        static void AddEmployee()
+        {
+            string firstName = ReadText("Ime");
+            while (firstName == "")
+                firstName = ReadText("Ime");
+
+            string lastName = ReadText("Prezime");
+            while (lastName == "")
+                lastName = ReadText("Prezime");
+
+            int year = ReadNumber("Godina rođenja");
+            while (year < 1900 || year > DateTime.Today.Year)
+                year = ReadNumber("Kriva godina, godina rođenja");
+
+            string gender = "";
+            while (gender == "")
+            {
+                Console.WriteLine("1 - Muški\n2 - Ženski");
+                string choice = ReadText("Spol");
+                if (choice == "1")
+                    gender = "Muški";
+                else if (choice == "2")
+                    gender = "Ženski";
+            }
+
+            string position = "";
+            while (position == "")
+            {
+                Console.WriteLine("1 - Recepcionar\n2 - Sobarica/Sobar\n3 - Kuhar");
+                string choice = ReadText("Pozicija");
+                if (choice == "1")
+                    position = "Recepcionar";
+                else if (choice == "2")
+                    position = "Sobarica/Sobar";
+                else if (choice == "3")
+                    position = "Kuhar";
+            }
+
+            if (Confirm($"Dodati zaposlenika {firstName} {lastName}?"))
+            {
+                employees.Add(new Employee(firstName, lastName, year, gender, position));
+                Console.WriteLine("Zaposlenik dodan.");
+            }
+            else
+            {
+                Console.WriteLine("Dodavanje prekinuto.");
+            }
+        }
+
 
 
     }
