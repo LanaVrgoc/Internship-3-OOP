@@ -7,12 +7,12 @@
       "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -44,7 +44,7 @@
               "RelativeDocumentMoniker": "domaci3\\Program.cs",
               "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Program.cs",
               "RelativeToolTip": "domaci3\\Program.cs",
-              "ViewState": "AgIAAE0BAAAAvmPIHjEwwD4BAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAABkCAAAAAAAAAAAwwDECAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T00:46:00.267Z",
               "EditorCaption": "",
@@ -61,18 +61,17 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T00:43:19.979Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Reservation.cs",
               "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Reservation.cs",
               "RelativeDocumentMoniker": "domaci3\\Reservation.cs",
               "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Reservation.cs",
               "RelativeToolTip": "domaci3\\Reservation.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwC0AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T00:41:52.831Z",
               "EditorCaption": "",
@@ -80,7 +79,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Person.cs",
               "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Person.cs",
               "RelativeDocumentMoniker": "domaci3\\Person.cs",
@@ -89,7 +88,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T00:41:33.548Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -103,7 +101,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T00:41:25.984Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -117,7 +114,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-27T19:10:09.152Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]

@@ -14,3 +14,4 @@ C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\domaci3.pdb
 C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\domaci3.genruntimeconfig.cache
 C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\ref\domaci3.dll
 C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\domaci3.csproj.Up2Date
+C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\domaci3.sourcelink.json

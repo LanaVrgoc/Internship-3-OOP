@@ -30,9 +30,28 @@
         UpdatedAt = DateTime.Now;
     }
 
-    public void Print()
+    public void Print(bool showGuest = false)
     {
+        string guestName = "";
+        if (showGuest)
+        {
+            guestName = $"{Guest.FirstName} {Guest.LastName} | ";
+        }
 
-        Console.WriteLine($"[{Id}] Soba {Room.Number} ({Room.Category}) | {CheckIn.ToString("yyyy-MM-dd")} -> {CheckOut.ToString("yyyy-MM-dd")} | {Nights} noći | {TotalPrice.ToString("0.00").Replace('.', ',')} € | {Status}");
+        Console.WriteLine($"[{Id}] {guestName}Soba {Room.Number} ({Room.Category}) | {CheckIn.ToString("yyyy-MM-dd")} -> {CheckOut.ToString("yyyy-MM-dd")} | {Nights} noci | {TotalPrice.ToString("0.00").Replace('.', ',')} eura | {Status}");
+    }
+
+    public void ChangeDates(DateTime checkIn, DateTime checkOut)
+    {
+        CheckIn = checkIn;
+        CheckOut = checkOut;
+        Nights = (checkOut - checkIn).Days;
+        TotalPrice = Nights * Room.Price;
+        UpdatedAt = DateTime.Now;
+    }
+
+    public bool CanDelete()
+    {
+        return Status != "Završena" && (CheckIn - DateTime.Now).TotalHours > 48;
     }
 }
