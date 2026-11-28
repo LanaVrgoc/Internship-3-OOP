@@ -1,0 +1,16 @@
+C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\domaci3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\domaci3.AssemblyInfoInputs.cache
+C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\domaci3.AssemblyInfo.cs
+C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\domaci3.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\source\repos\domaci3\domaci3\bin\Debug\net10.0\domaci3.exe
+C:\Users\Korisnik\source\repos\domaci3\domaci3\bin\Debug\net10.0\domaci3.deps.json
+C:\Users\Korisnik\source\repos\domaci3\domaci3\bin\Debug\net10.0\domaci3.runtimeconfig.json
+C:\Users\Korisnik\source\repos\domaci3\domaci3\bin\Debug\net10.0\domaci3.runtimeconfig.dev.json
+C:\Users\Korisnik\source\repos\domaci3\domaci3\bin\Debug\net10.0\domaci3.dll
+C:\Users\Korisnik\source\repos\domaci3\domaci3\bin\Debug\net10.0\domaci3.pdb
+C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\domaci3.dll
+C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\refint\domaci3.dll
+C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\domaci3.pdb
+C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\domaci3.genruntimeconfig.cache
+C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\ref\domaci3.dll
+C:\Users\Korisnik\source\repos\domaci3\domaci3\obj\Debug\net10.0\domaci3.csproj.Up2Date
