@@ -3,24 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|solutionrelative:domaci3\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{081911D8-8B24-95D4-A7E5-B800B91CF6F1}|domaci3\\domaci3.csproj|c:\\users\\korisnik\\source\\repos\\domaci3\\domaci3\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -34,17 +42,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Shift.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Shift.cs",
+              "RelativeDocumentMoniker": "domaci3\\Shift.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Shift.cs",
+              "RelativeToolTip": "domaci3\\Shift.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T02:01:44.965Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Employee.cs",
+              "RelativeDocumentMoniker": "domaci3\\Employee.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Employee.cs",
+              "RelativeToolTip": "domaci3\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T02:01:32.697Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Program.cs",
               "RelativeDocumentMoniker": "domaci3\\Program.cs",
               "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Program.cs",
               "RelativeToolTip": "domaci3\\Program.cs",
-              "ViewState": "AgIAABYCAAAAAAAAAAAuwAwCAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAIkDAAAAAAAAAAAmwJYDAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T00:46:00.267Z",
               "EditorCaption": "",
@@ -52,13 +88,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "Room.cs",
               "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Room.cs",
               "RelativeDocumentMoniker": "domaci3\\Room.cs",
               "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Room.cs",
               "RelativeToolTip": "domaci3\\Room.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAowCAAAACRAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwB4AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T00:43:19.979Z",
               "EditorCaption": "",
@@ -66,7 +102,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "Reservation.cs",
               "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Reservation.cs",
               "RelativeDocumentMoniker": "domaci3\\Reservation.cs",
@@ -75,18 +111,17 @@
               "ViewState": "AgIAACIAAAAAAAAAAAAkwC0AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T00:41:52.831Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Person.cs",
               "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Person.cs",
               "RelativeDocumentMoniker": "domaci3\\Person.cs",
               "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Person.cs",
               "RelativeToolTip": "domaci3\\Person.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T00:41:33.548Z",
               "EditorCaption": "",
@@ -94,13 +129,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Guest.cs",
               "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Guest.cs",
               "RelativeDocumentMoniker": "domaci3\\Guest.cs",
               "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Guest.cs",
               "RelativeToolTip": "domaci3\\Guest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T00:41:25.984Z",
               "EditorCaption": "",
@@ -108,7 +143,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "Entity.cs",
               "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\domaci3\\domaci3\\Entity.cs",
               "RelativeDocumentMoniker": "domaci3\\Entity.cs",
@@ -117,7 +152,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-27T19:10:09.152Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
