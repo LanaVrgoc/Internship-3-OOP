@@ -21,6 +21,8 @@
                         GuestMenu(guests);
                         break;
                     case "2":
+                        ReservationMenu();
+                        break;
                     case "3":
                     case "4":
                         Console.WriteLine("nije jos aa");
@@ -350,6 +352,211 @@
 
             Console.WriteLine("Nemate rezervaciju s tim id-om.");
         }
+
+
+        static void ReservationMenu()
+        {
+            while (true)
+            {
+                Console.WriteLine("\n1 - Prikaz svih rezervacija\n2 - Dodavanje rezervacije\n3 - Pretraživanje rezervacija\n4 - Uređivanje rezervacije\n5 - Brisanje rezervacije\n6 - Povratak na prethodni izbornik");
+                string choice = ReadText("Odabir");
+
+                switch (choice)
+                {
+                    case "1":
+                        PrintAllReservations();
+                        break;
+                    case "2":
+                        AddReservation();
+                        break;
+                    case "3":
+                        SearchReservations();
+                        break;
+                    case "4":
+                        EditReservation();
+                        break;
+                    case "5":
+                        DeleteReservation();
+                        break;
+                    case "6":
+                        return;
+                    default:
+                        Console.WriteLine("Krivi unos");
+                        break;
+                }
+            }
+        }
+
+        static void PrintAllReservations()
+        {
+            if (reservations.Count == 0)
+                Console.WriteLine("Nema rezervacija.");
+
+            foreach (var reservation in reservations)
+            {
+                reservation.Print(true);
+            }
+        }
+
+        static void AddReservation()
+        {
+            foreach (var guest in guests)
+            {
+                Console.WriteLine($"[{guest.Id}] {guest.FirstName} {guest.LastName} | {guest.Email}");
+            }
+
+            int id = ReadNumber("Id gosta ili 0 za povratak");
+            if (id == 0)
+                return;
+
+            foreach (var guest in guests)
+            {
+                if (guest.Id == id)
+                {
+                    NewReservation(guest);
+                    return;
+                }
+            }
+
+            Console.WriteLine("Gost nije na listi.");
+        }
+
+        static void PrintDetails(Reservation reservation)
+        {
+            reservation.Print(true);
+            Console.WriteLine($"Email gosta: {reservation.Guest.Email}");
+            Console.WriteLine($"Kreirano: {reservation.CreatedAt} | Zadnja promjena: {reservation.UpdatedAt}");
+        }
+
+        static int FindReservation(int id)
+        {
+            for (int i = 0; i < reservations.Count; i++)
+            {
+                if (reservations[i].Id == id)
+                    return i;
+            }
+            return -1;
+        }
+
+        static void SearchReservations()
+        {
+            Console.WriteLine("1 - Po id-u\n2 - Po prezimenu gosta");
+            string choice = ReadText("Odabir");
+
+            switch (choice)
+            {
+                case "1":
+                    int index = FindReservation(ReadNumber("Id rezervacije"));
+                    if (index == -1)
+                        Console.WriteLine("Nema takve rezervacije.");
+                    else
+                        PrintDetails(reservations[index]);
+                    break;
+                case "2":
+                    string lastName = ReadText("Prezime gosta");
+                    bool found = false;
+                    foreach (var reservation in reservations)
+                    {
+                        if (reservation.Guest.LastName.ToLower() == lastName.ToLower())
+                        {
+                            PrintDetails(reservation);
+                            found = true;
+                        }
+                    }
+                    if (!found)
+                        Console.WriteLine("Nema rezervacije.");
+                    break;
+                default:
+                    Console.WriteLine("Krivi unos");
+                    break;
+            }
+        }
+
+        static void EditReservation()
+        {
+            PrintAllReservations();
+
+            int id = ReadNumber("Id rezervacije za uređivanje ili 0 za povratak");
+            if (id == 0)
+                return;
+
+            int index = FindReservation(id);
+            if (index == -1)
+            {
+                Console.WriteLine("Nema takve rezervacije.");
+                return;
+            }
+
+            Reservation reservation = reservations[index];
+            if (reservation.Status != "Potvrđena")
+            {
+                Console.WriteLine("Mogu se uređivati samo potvrđene rezervacije.");
+                return;
+            }
+
+            DateTime checkIn = ReadDate("Novi datum dolaska");
+            DateTime checkOut = ReadDate("Novi datum odlaska");
+
+            bool pastCheckIn = checkIn < DateTime.Today && checkIn != reservation.CheckIn;
+            if (pastCheckIn || checkOut <= checkIn || checkOut < DateTime.Today)
+            {
+                Console.WriteLine("Krivi datumi.");
+                return;
+            }
+            List<Reservation> others = new List<Reservation>(reservations);
+            others.Remove(reservation);
+
+            if (!reservation.Room.IsFree(others, checkIn, checkOut))
+            {
+                Console.WriteLine("Soba nije slobodna");
+                return;
+            }
+
+            double newPrice = (checkOut - checkIn).Days * reservation.Room.Price;
+
+            if (Confirm($"Spremiti promjene? Nova cijena je {newPrice} eura."))
+            {
+                reservation.ChangeDates(checkIn, checkOut);
+                Console.WriteLine("Rezervacija uređena.");
+            }
+            else
+            {
+                Console.WriteLine("Uređivanje prekinuto.");
+            }
+        }
+
+        static void DeleteReservation()
+        {
+            PrintAllReservations();
+
+            int id = ReadNumber("Id rezervacije za brisanje ili 0 za povratak");
+            if (id == 0)
+                return;
+
+            int index = FindReservation(id);
+            if (index == -1)
+            {
+                Console.WriteLine("Nema takve rezervacije.");
+                return;
+            }
+
+            if (!reservations[index].CanDelete())
+            {
+                Console.WriteLine("Ne može se obrisati (dolazak mora biti za više od 48h i ne smije biti završena).");
+                return;
+            }
+
+            if (Confirm("Obrisati rezervaciju?"))
+            {
+                reservations.RemoveAt(index);
+                Console.WriteLine("Rezervacija obrisana.");
+            }
+            else
+            {
+                Console.WriteLine("Brisanje prekinuto.");
+            }
+        }
+
 
     }
 }

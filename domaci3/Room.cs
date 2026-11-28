@@ -30,6 +30,6 @@
             if (reservation.Room == this)
                 count++;
 
-        Console.WriteLine($"[{Id}] Soba {Number} | {Floor}. kat | {Category} | {Capacity} ljudi | {Price.ToString("0.00").Replace('.', ',')} €/noć | broj rezervacija: {count}");
+        Console.WriteLine($"[{Id}] Soba {Number} | {Floor}. kat | {Category} | {Capacity} ljudi | {Price.ToString("0.00").Replace('.', ',')} eura/noć | broj rezervacija: {count}");
     }
 }
